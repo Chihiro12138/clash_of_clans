@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "title": "部落冲突：建造、战斗、征服",
+    "description": "建造你的村庄，训练军队，在《部落冲突》中打造势不可挡的帝国。"
+  },
+  "nav": {
+    "ariaLabel": "主导航",
+    "homeAriaLabel": "返回部落冲突首页",
+    "brand": "部落冲突",
+    "playFree": "免费畅玩",
+    "items": [
+      { "label": "英雄", "href": "#heroes" },
+      { "label": "防御", "href": "#defenses" },
+      { "label": "玩法", "href": "#features" },
+      { "label": "历程", "href": "#history" }
+    ]
+  },
+  "hero": {
+    "backgroundAlt": "薄雾中的奇幻城堡",
+    "eyebrow": "超级细胞 · 免费畅玩 · 2012",
+    "titleStart": "部落",
+    "titleEnd": "冲突",
+    "description": "建造你的村庄，训练你的军队，与全球数百万玩家激战。加入部落，参与部落战，打造势不可挡的帝国——iOS 和安卓平台均可免费畅玩。",
+    "download": "立即免费下载",
+    "explore": "探索游戏玩法 →",
+    "stats": [
+      { "value": "5亿+", "label": "活跃玩家", "detail": "全球下载量" },
+      { "value": "190+", "label": "覆盖国家和地区", "detail": "全球玩家同场竞技" },
+      { "value": "2012", "label": "正式上线", "detail": "2013 年登陆安卓" },
+      { "value": "17本", "label": "最高大本营", "detail": "2025 年等级上限" }
+    ]
+  },
+  "roster": {
+    "eyebrow": "军队",
+    "title": "战场传奇",
+    "description": "训练数十种独特兵种，部署拥有扭转战局能力的强大英雄。",
+    "ariaLabel": "军队阵容",
+    "tabs": [
+      { "id": "heroes", "label": "👑 英雄" },
+      { "id": "troops", "label": "⚔️ 兵种" }
+    ],
+    "level": "等级",
+    "damage": "攻击力",
+    "health": "生命值",
+    "heroes": [
+      { "name": "野蛮人之王", "role": "黑暗重油英雄", "level": 95, "dps": 340, "hp": "8,900", "icon": "⚔️", "description": "铁拳技能会召唤野蛮人并恢复生命值。" },
+      { "name": "弓箭女皇", "role": "圣水英雄", "level": 95, "dps": 285, "hp": "7,200", "icon": "🏹", "description": "皇家披风能让她隐身，并召唤弓箭手助战。" },
+      { "name": "大守护者", "role": "圣水英雄", "level": 65, "dps": 160, "hp": "6,100", "icon": "🔮", "description": "永恒书卷可让附近部队暂时无敌。" },
+      { "name": "飞盾战神", "role": "黑暗重油英雄", "level": 45, "dps": 430, "hp": "5,200", "icon": "🗡️", "description": "搜寻盾牌会向防御建筑掷出威力巨大的盾牌。" },
+      { "name": "亡灵王子", "role": "黑暗重油英雄", "level": 30, "dps": 380, "hp": "6,800", "icon": "👑", "description": "暗影维度能召唤一支亡灵大军围攻敌人。" }
+    ],
+    "troops": [
+      { "name": "皮卡超人", "role": "圣水兵种", "level": 12, "dps": 660, "hp": "5,600", "icon": "🤖", "description": "完美狂暴骑士杀手，是最强大的近战兵种。" },
+      { "name": "雷电飞龙", "role": "圣水兵种", "level": 6, "dps": 230, "hp": "3,100", "icon": "⚡", "description": "闪电可在最多 5 个目标之间跳跃，摧毁敌方防御。" },
+      { "name": "雪怪", "role": "圣水兵种", "level": 6, "dps": 185, "hp": "5,400", "icon": "🐻", "description": "受到足够伤害时会放出雪怪宝宝。" }
+    ]
+  },
+  "spells": {
+    "eyebrow": "魔法",
+    "title": "强力法术",
+    "items": [
+      { "icon": "😡", "name": "狂暴法术", "effect": "速度 +40%，伤害 +40%", "color": "#c0392b" },
+      { "icon": "❄️", "name": "冰冻法术", "effect": "冻结防御建筑与部队", "color": "#2980b9" },
+      { "icon": "⚡", "name": "闪电法术", "effect": "造成 1,800 点范围伤害", "color": "#f39c12" },
+      { "icon": "🦇", "name": "蝙蝠法术", "effect": "召唤 14–28 只蝙蝠", "color": "#8e44ad" },
+      { "icon": "👥", "name": "克隆法术", "effect": "最多复制 25 单位空间", "color": "#27ae60" },
+      { "icon": "🌀", "name": "回溯法术", "effect": "将部队传送回军营", "color": "#16a085" }
+    ]
+  },
+  "defenses": {
+    "eyebrow": "守护你的村庄",
+    "title": "防御建筑",
+    "description": "部署强力防御建筑，守护资源免受敌方掠夺。",
+    "level": "等级",
+    "damage": "攻击力",
+    "range": "射程",
+    "hint": "点击任意防御建筑，展开查看详情",
+    "items": [
+      { "id": "eagle", "name": "天鹰火炮", "level": 6, "dps": 340, "range": "7.5 格", "color": "#8b6914", "description": "会随敌军部署逐渐充能，造成毁灭性的范围伤害。" },
+      { "id": "scattershot", "name": "投石炮", "level": 4, "dps": 210, "range": "9 格", "color": "#5a4a6b", "description": "投掷会在地面弹跳的巨石，摧毁城墙和建筑。" },
+      { "id": "地狱之塔", "name": "地狱之塔", "level": 11, "dps": 250, "range": "7 格", "color": "#c0392b", "description": "可切换单头或多头模式，灼烧护盾与英雄。" },
+      { "id": "xbow", "name": "X连弩", "level": 11, "dps": 190, "range": "14 格", "color": "#2c7a2c", "description": "拥有游戏中最远的防御射程，可切换对地或对空模式。" },
+      { "id": "monolith", "name": "单头塔", "level": 4, "dps": 450, "range": "6 格", "color": "#1a2a3a", "description": "造成灵魂伤害，可绕过护盾并直接攻击目标灵魂。" },
+      { "id": "spell-tower", "name": "法术塔", "level": 5, "dps": 180, "range": "8 格", "color": "#6a3a8a", "description": "会为防御建筑施放狂暴、蔓生或隐形法术。" }
+    ]
+  },
+  "features": {
+    "eyebrow": "游戏模式",
+    "title": "精彩永不落幕",
+    "description": "从部落战到部落都城突袭周末，总有新的挑战等待征服。",
+    "items": [
+      { "icon": "⚔️", "title": "部落战", "stat": "最高 50 对 50", "description": "支持 15 对 15、25 对 25 或 50 对 50 的 23 小时对战。与部落成员协同进攻，赢取胜利之星和专属奖励。" },
+      { "icon": "🏆", "title": "部落对战联赛", "stat": "8 个联赛等级", "description": "每月在青铜到传奇的 8 个联赛中竞逐。赢取联赛奖章并在联赛商店兑换奖励。" },
+      { "icon": "🏰", "title": "突袭周末", "stat": "每周末开启", "description": "与部落成员进攻其他部落的都城区域，赢取都城金币来升级部落都城。" },
+      { "icon": "🎮", "title": "部落竞赛", "stat": "分级奖励", "description": "共同完成挑战，解锁魔法物品、建筑工人药水和研究药水等分级奖励。" },
+      { "icon": "🔨", "title": "建筑大师基地", "stat": "独立世界", "description": "拥有独立进度、兵种与防御的全新基地。对战模式让你与其他玩家一较高下。" },
+      { "icon": "🌆", "title": "部落都城", "stat": "10 个区域", "description": "与部落成员共同建造和升级跨越多个区域的都城，并在突袭周末中守卫它。" }
+    ]
+  },
+  "timeline": {
+    "eyebrow": "成长历程",
+    "title": "大本营里程碑",
+    "description": "历经 12 年以上的进化，从一座朴素村庄成长为 17 级大本营。",
+    "items": [
+      { "th": "1 级大本营", "year": "2012", "unlock": "新手教程与基础玩法", "color": "#8b7355" },
+      { "th": "6 级大本营", "year": "2013", "unlock": "黑暗重油与飞龙", "color": "#4a4a6a" },
+      { "th": "10 级大本营", "year": "2016", "unlock": "地狱之塔与大守护者", "color": "#2a4a2a" },
+      { "th": "12 级大本营", "year": "2018", "unlock": "巨型特斯拉与投石炮", "color": "#6a1a1a" },
+      { "th": "14 级大本营", "year": "2021", "unlock": "战宠小屋与动物伙伴", "color": "#1a1a6a" },
+      { "th": "16 级大本营", "year": "2023", "unlock": "合并防御与亡灵王子", "color": "#6a3a1a" },
+      { "th": "17 级大本营", "year": "2025", "unlock": "法术塔与根蔓骑士满级", "color": "#2a1a4a" }
+    ]
+  },
+  "download": {
+    "backgroundAlt": "薄雾中的城堡",
+    "title": "你的村庄正在等待",
+    "description": "加入超过 5 亿名玩家。建造、战斗、征服。\n《部落冲突》始终可免费下载安装，过去如此，未来亦然。",
+    "apple": "苹果应用商店",
+    "google": "谷歌应用商店"
+  },
+  "footer": {
+    "copyright": "© 2012–2025 超级细胞公司。保留所有权利。",
+    "trademark": "《部落冲突》为超级细胞公司的注册商标。",
+    "ariaLabel": "页脚链接",
+    "supercell": "超级细胞",
+    "reddit": "Reddit 社区",
+    "official": "官方网站"
+  }
+}
